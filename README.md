@@ -72,12 +72,16 @@ en Hybridge Education.
 |---|---|
 | Ecuaciones diferenciales - Método de Euler | [Ver código](https://github.com/Euan24/ecuaciones-diferenciales-euler) |
 
+
 ## Actividades
 
-Ejercicios de programación, prácticas individuales, experimentación
-y aprendizaje de nuevas tecnologías.
+Repositorio de prácticas, ejercicios y experimentación con
+diferentes tecnologías para reforzar mis conocimientos de programación.
 
----
+| Actividad | Temática | Repositorio |
+|---|---|---|
+| Práctica de Git | Control de versiones, ramas y commits | [Ver código](https://github.com/Euan24/practica-git) |
+
 
 ## Formación académica
 
