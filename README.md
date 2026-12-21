@@ -29,17 +29,48 @@ práctica de conocimientos tecnológicos.
 
 Actualmente en construcción.
 
+
 ## Proyectos escolares
 
-Proyectos académicos desarrollados durante mi formación en ingeniería,
-en áreas como:
+Proyectos y prácticas realizados durante mi formación académica
+en Hybridge Education.
 
-- Inteligencia artificial y Machine Learning.
-- Deep Learning.
-- Ciencia de datos.
-- Desarrollo Backend.
-- Pruebas de software.
-- Matemáticas aplicadas.
+### Inteligencia Artificial y Deep Learning
+
+| Proyecto | Repositorio |
+|---|---|
+| Arquitecturas CNN | [Ver código](https://github.com/Euan24/Arquitecturas_cnn) |
+| Perceptrón multicapa | [Ver código](https://github.com/Euan24/Perceptr-n-multicapa) |
+| Aprendizaje supervisado | [Ver código](https://github.com/Euan24/aprendizaje_supervisado) |
+| Aprendizaje no supervisado | [Ver código](https://github.com/Euan24/aprendizaje_no_supervisado) |
+| Análisis de sentimientos | [Ver código](https://github.com/Euan24/analisis_de_sentimientos) |
+
+### Ciencia de datos
+
+| Proyecto | Repositorio |
+|---|---|
+| Fundamentos de NumPy | [Ver código](https://github.com/Euan24/numpy_basico) |
+| Limpieza de datos y EDA | [Ver código](https://github.com/Euan24/limpieza_datos_y_eda) |
+
+### Desarrollo de software
+
+| Proyecto | Repositorio |
+|---|---|
+| Automatización simple | [Ver código](https://github.com/Euan24/automatizaci-n_simple) |
+| CSS Box Model | [Ver código](https://github.com/Euan24/hybridgeeducation-fdw-lab-box-model-v2-lab1-box-model) |
+
+### Testing y calidad de software
+
+| Proyecto | Repositorio |
+|---|---|
+| Pruebas unitarias con Jest | [Ver código](https://github.com/Euan24/-pruebas-unitarias-02-entorno-jest-primer-test) |
+| Configuración de pruebas unitarias | [Ver código](https://github.com/Euan24/pruebas_unitarias_software_01_setup) |
+
+### Matemáticas aplicadas
+
+| Proyecto | Repositorio |
+|---|---|
+| Ecuaciones diferenciales - Método de Euler | [Ver código](https://github.com/Euan24/ecuaciones-diferenciales-euler) |
 
 ## Actividades
 
